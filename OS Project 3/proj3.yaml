@@ -1,0 +1,20 @@
+categoricals:
+  path: categories
+  files:
+    - education.txt
+    - healthcare.txt
+    - transportation.txt
+    - environment.txt
+
+books:
+  - acts/scActs2017.zip
+  - acts/scActs2018.zip
+  - acts/scActs2019.zip
+  - acts/scActs2020.zip
+  - acts/scActs2021.zip
+  - acts/scActs2023.zip
+  - acts/scActs2024.zip
+  - acts/scActs2025.zip
+
+output:
+  path: results/classifications.yaml

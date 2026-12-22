@@ -1,0 +1,304 @@
+No. 40
+(R59, H3276)
+AN ACT TO AMEND THE SOUTH CAROLINA CODE OF
+LAWS BY ENACTING THE “SOUTH CAROLINA HANDSFREE AND DISTRACTED DRIVING ACT” BY AMENDING
+SECTION 56‑5‑3890, RELATING TO UNLAWFUL USE OF
+WIRELESS ELECTRONIC COMMUNICATION DEVICES
+WHILE OPERATING MOTOR VEHICLES, SO AS TO DELETE
+CERTAIN TERMS AND THEIR DEFINITIONS, TO DEFINE
+THE TERM “MOBILE ELECTRONIC DEVICE,” TO PROVIDE
+THE CIRCUMSTANCES WHEN MOBILE ELECTRONIC
+DEVICES MAY NOT BE USED WHILE OPERATING A MOTOR
+VEHICLE, TO CREATE THE OFFENSE OF DISTRACTED
+DRIVING AND PROVIDE PENALTIES, TO PROVIDE FOR THE
+DISBURSEMENT OF FINES IMPOSED PURSUANT TO THIS
+SECTION, TO PROVIDE THE CIRCUMSTANCES UPON
+WHICH THIS SECTION MAY BE ENFORCED, TO PROVIDE
+FOR THE SHARING OF CERTAIN INFORMATION WITH THE
+DEPARTMENT OF PUBLIC SAFETY, AND TO PROVIDE THIS
+SECTION IS NOT SUBJECT TO PROVISIONS RELATED TO
+CITIZENS ARRESTS; BY AMENDING SECTION 56-1-720,
+RELATING TO POINTS THAT MAY BE ASSESSED AGAINST
+A PERSON’S DRIVING RECORD FOR MOTOR VEHICLE
+
+DRIVING VIOLATIONS, SO AS TO PROVIDE THAT A
+SECOND OR SUBSEQUENT OFFENSE OF DISTRACTED
+DRIVING IS A TWO-POINT VIOLATION; TO PROVIDE THE
+DEPARTMENT OF TRANSPORTATION SHALL ERECT SIGNS
+ADVISING MOTORISTS OF THE PROVISIONS OF THIS ACT;
+TO PROVIDE ONLY WARNINGS MAY BE ISSUED FOR
+CERTAIN VIOLATIONS FOR A CERTAIN PERIOD; AND TO
+PROVIDE THE DEPARTMENT OF PUBLIC SAFETY SHALL
+FILE A REPORT WITH CERTAIN OFFICIALS CONTAINING
+INFORMATION ABOUT PERSONS STOPPED PURSUANT TO
+THIS ACT.
+Be it enacted by the General Assembly of the State of South Carolina:
+South Carolina Hands-Free and Distracted Driving Act
+SECTION 1. This act may be referred to and cited as the “South
+Carolina Hands‑Free and Distracted Driving Act.”
+Distracted driving
+SECTION 2. Section 56‑5‑3890 of the S.C. Code is amended to read:
+Section 56‑5‑3890. (A) For purposes of this section “mobile
+electronic device” means a cellular telephone, portable computer, GPS
+receiver, electronic game, or any substantially similar stand‑alone
+electronic device used to communicate, display, or record digital
+content. “Mobile electronic device” does not include a citizens band
+radio, amateur radio, ham radio, commercial two-way radio or its
+functional equivalent, subscription‑based emergency communication
+device, or prescribed medical device.
+(B) While operating a motor vehicle on any public highway of this
+State, a person shall not:
+(1) hold or support, with any part of the body, a mobile electronic
+device. This provision does not prohibit the use of an earpiece or device
+worn on a wrist to conduct voice‑based communication;
+(2) read, compose, or transmit any text including, but not limited to,
+a text message, email, application interaction, or website information on
+a mobile electronic device;
+(3) watch motion including, but not limited to, a video, movie,
+game, or video call on a mobile electronic device.
+(C) This section does not apply to a motor vehicle operator who is:
+
+(1) lawfully parked or stopped;
+(2) initiating a voice‑based communication that is automatically
+converted by the device and sent as text, provided that the device is not
+held by the operator or supported with any part of the body by the
+operator;
+(3) reporting an accident, emergency, or safety hazard to a public
+safety official;
+(4) transmitting or receiving data as part of a digital dispatch system
+while performing occupational duties or while conducting network
+performance testing or testing required by the Federal Communications
+Commission;
+(5) a first responder while performing official duties;
+(6) using a mobile electronic device for the purpose of:
+(a) navigation, listening to audio‑based content, or obtaining
+traffic and road condition information in a manner that does not require
+the operator to type, provided that the device is not held by the operator
+or supported with any part of the body by the operator;
+(b) using a mobile electronic device to initiate or end a cellular
+call in a manner that does not require the operator to type, provided that
+the device is not held by the operator or supported with any part of the
+body by the operator; or
+(c) unlocking the device for a purpose listed in subitems (a) or
+(b), provided that the device is not held by the operator or supported with
+any part of the body by the operator; or
+(7) using equipment or services installed by the original
+manufacturer of the vehicle.
+(D)(1) A person who is adjudicated to be in violation of this section is
+guilty of distracted driving and, upon conviction:
+(a) for a first offense, must be fined one hundred dollars, no part
+of which may be suspended;
+(b) for a second or subsequent offense, must be fined two
+hundred dollars, no part of which may be suspended, and must have two
+points assessed against his motor vehicle operating record.
+(2) Only those offenses which occurred within three years,
+including and immediately preceding the date of the last offense, shall
+constitute prior offenses within the meaning of this subsection.
+(3) The Department of Public Safety must receive twenty‑five
+percent of the fines imposed for violations of this section. Funds
+provided to the department pursuant to this section must be used to
+educate the public on the dangers of distracted driving and the provisions
+of this act.
+(E) A law enforcement officer shall not:
+
+(1) stop a person for a violation of this section except when the
+officer has reasonable suspicion that a violation has occurred based on
+the officer’s clear and unobstructed view of a person who is unlawfully
+using a wireless electronic communication device while operating a
+motor vehicle on the public streets and highways of this State;
+(2) seize, search, view, or require the forfeiture of a mobile
+electronic device because of a violation of this section;
+(3) search or request to search a motor vehicle, operator, or
+passenger in a motor vehicle, solely because of a violation of this section;
+or
+(4) make a custodial arrest solely because of a violation of this
+section, except upon a warrant issued for failure to appear in court when
+summoned or for failure to pay an imposed fine.
+(F) The Department of Motor Vehicles shall maintain and provide
+citation information pursuant to this section to the Department of Public
+Safety. The Department of Public Safety shall maintain
+statistical information regarding citations issued pursuant to this section.
+(G) This section preempts ordinances, regulations, and resolutions
+adopted by political subdivisions regarding persons using mobile
+electronic devices while operating motor vehicles on the public
+highways of this State.
+(H) The provisions of this section are not subject to the provisions
+contained in Section 17‑13‑10 and Section 17‑13‑20, both of which are
+related to what is commonly referred to as “citizens arrest.”
+Points system
+SECTION 3. Section 56-1-720 of the S.C. Code is amended to read:
+Section 56-1-720. There is established a point system for the
+evaluation of the operating record of persons to whom a license to
+operate motor vehicles has been granted and for the determination of the
+continuing qualifications of these persons for the privileges granted by
+the license to operate motor vehicles. The system shall have as its basic
+element a graduated scale of points assigning relative values to the
+various violations in accordance with the following schedule:
+VIOLATION
+Reckless
+driving
+
+POINTS
+
+Passing
+
+stopped school
+bus
+Hit-and-run,
+property
+damages only
+
+Driving
+too
+fast
+for
+conditions, or
+speeding:
+(1)
+
+No more 2
+than
+
+m.p.h.
+above the
+posted
+limits
+
+(2)
+
+More than 4
+10 m.p.h.
+but
+less
+than
+
+m.p.h.
+above the
+posted
+limits
+
+(3)
+
+25 m.p.h. or 6
+above the
+posted
+limits
+
+Disobedience 4
+of any official
+traffic control
+device
+Disobedience 4
+to
+officer
+directing
+traffic
+
+Failing
+to 4
+yield right-ofway
+Driving
+on 4
+wrong side of
+road
+Passing
+unlawfully
+
+Turning
+unlawfully
+
+Driving
+
+through
+or
+within safety
+zone
+Shifting lanes 2
+without safety
+precaution
+Improper
+dangerous
+parking
+
+Following too 4
+closely
+Failing to dim 2
+lights
+Operating
+
+with improper
+lights
+Operating
+
+with improper
+brakes
+
+Distracted
+
+driving
+(second
+or
+subsequent
+offense)
+Operating
+vehicle
+unsafe
+condition
+
+a 2
+in
+
+Driving
+in 2
+improper lane
+Improper
+backing
+
+Endangerment 2
+of a highway
+worker,
+no
+injury
+Endangerment 4
+of a highway
+worker, injury
+results
+Signage
+SECTION 4. At every interstate highway ingress, the Department of
+Transportation shall erect a sign advising motorists of this act.
+Issuance of warnings
+SECTION 5. During the first one hundred eighty days after the
+effective date of this act, law enforcement officers shall only issue
+warnings for violations of Section 56‑5‑3890, as amended by this act.
+Reports
+SECTION 6. At the end of each fiscal year, the Department of Public
+Safety shall report to the Governor, the President of the Senate, the
+Speaker of the House of Representatives, the Chairman of the Senate
+
+Transportation Committee, and the Chairman of the House Education
+and Public Works Committee the age, gender, and race of every driver
+issued a citation, as well as every instance that a citation is not issued
+following a traffic stop made pursuant to this act. The data must be
+reported at least by statewide totals for local law enforcement agencies,
+state law enforcement agencies, and state university law enforcement
+agencies. The statewide total for local law enforcement agencies shall
+combine the data collected by county and the municipal law enforcement
+agencies.
+Savings clause
+SECTION 7. The repeal or amendment by this act of any law, whether
+temporary or permanent or civil or criminal, does not affect pending
+actions, rights, duties, or liabilities founded thereon, or alter, discharge,
+release or extinguish any penalty, forfeiture, or liability incurred under
+the repealed or amended law, unless the repealed or amended provision
+shall so expressly provide. After the effective date of this act, all laws
+repealed or amended by this act must be taken and treated as remaining
+in full force and effect for the purpose of sustaining any pending or
+vested right, civil action, special
+proceeding, criminal prosecution, or appeal existing as of the effective
+date of this act, and for the enforcement of rights, duties, penalties,
+forfeitures, and liabilities as they stood under the repealed or amended
+laws.
+Time effective
+SECTION 8. This act takes effect September 1, 2025.
+Ratified the 8th day of May, 2025
+Approved the 12th day of May, 2025

@@ -1,0 +1,130 @@
+No. 191
+(R209, S810)
+AN ACT TO AMEND SECTION 40-39-70, CODE OF LAWS OF
+SOUTH CAROLINA, 1976, RELATING TO RECORDKEEPING
+AND
+MISCELLANEOUS
+REQUIREMENTS
+OF
+PAWNBROKERS, SO AS TO REQUIRE PAWNBROKERS KEEP
+DIGITAL PHOTOGRAPHS OF GOODS, ARTICLES, OR
+THINGS PAWNED; TO AMEND SECTION 40-39-90,
+RELATING TO RECORDS PAWNBROKERS SHALL
+MAINTAIN FOR INSPECTION BY CERTAIN PUBLIC
+OFFICIALS, SO AS TO PROVIDE PAWNSHOPS OPERATING
+IN THIS STATE SHALL PROVIDE ALL RECORDS OF
+PLEDGED ITEMS BY ELECTRONIC DATA TRANSFER TO A
+DATABASE SYSTEM ACCESSIBLE BY LAW ENFORCEMENT
+AND APPROVED BY THE SOUTH CAROLINA DEPARTMENT
+OF CONSUMER AFFAIRS; TO AMEND SECTION 40-39-145,
+RELATING TO HOLD ORDERS, SO AS TO REVISE
+PROCEDURES FOR LAW ENFORCEMENT TREATMENT OF
+PAWNED PROPERTY BELIEVED TO BE STOLEN OR
+MISAPPROPRIATED, AND RIGHTS AND OBLIGATIONS OF
+CERTAIN RELATED PARTIES; AND TO AMEND SECTION
+40-39-160, RELATING TO PENALTIES FOR VIOLATIONS, SO
+AS TO PROVIDE CRIMINAL PENALTIES FOR CERTAIN
+KNOWING AND WILLING VIOLATIONS CONCERNING
+PAWN TICKETS.
+Be it enacted by the General Assembly of the State of South Carolina:
+Recordkeeping requirements, digital photographs
+SECTION 1. Section 40-39-70 of the 1976 Code is amended to read:
+“Section 40-39-70. (A) A pawnbroker shall keep a record, at the time
+of any loan or purchase, containing:
+(1) an account, description, and digital photograph of the goods,
+articles, or things pawned, pledged, or purchased;
+(2) the amount of money loaned thereon;
+(3) the time of pledging them;
+(4) the charges or the rate of interest to be paid on the loan; and
+
+(5) the name and residence of the person selling, pawning, or
+pledging the goods, articles, or things.
+(B) Before a pledge or purchase, the pawnbroker shall verify the
+identity of the pledgor or seller by reviewing a state-issued or federally
+issued photographic identification card, including a United States
+military identification card, or a passport issued by the United States.
+(C) A pawn or purchase transaction must be performed by the owner
+of the property, or his authorized agent, whose identity and agency
+relationship must be verified by the pawnbroker.”
+Recordkeeping, electronic transfers, database
+SECTION 2. Section 40-39-90 of the 1976 Code is amended to read:
+“Section 40-39-90. (A) Records kept by pawnbrokers pursuant to
+this chapter must at all reasonable times be open to the inspection by
+court officials, law enforcement officers, the Administrator of the
+Department of Consumer Affairs, and their designees. Any loan records
+identifying any individual must be handled in a confidential manner at
+all times.
+(B) Pawnshops operating in this State shall provide all records of
+pledged items by electronic data transfer to a database system accessible
+by law enforcement and approved by the South Carolina Department of
+Consumer Affairs.”
+Hold orders
+SECTION 3. Section 40-39-145 of the 1976 Code is amended to read:
+“Section 40-39-145. (A) When an appropriate law enforcement
+official has probable cause to believe that property in the possession of
+a pawnbroker is misappropriated or stolen, he shall deliver to the
+pawnbroker the relevant police report or case number pertaining to the
+property, and the pawnbroker shall release the property to the
+appropriate law enforcement agency for use in a criminal investigation
+or return the property to the identified innocent owner. A pawnbroker
+who releases the property to law enforcement must be listed as a
+statutory victim on all transmitted reports and case files. If at the
+conclusion of the criminal investigation no identifiable innocent owner
+is found, the property must be returned to the pawnbroker by the
+appropriate law enforcement agency.
+
+(B) The release of the property to the custody of the appropriate law
+enforcement official is not considered a waiver or release of the
+pawnbroker’s property rights or interest in the property. Upon
+completion of the criminal proceeding involving the property identified
+as stolen, the court additionally shall order the conveying customer to
+pay restitution to the pawnbroker in the amount received by the
+conveying customer for the property.
+(C) When law enforcement seizes property pursuant to subsection
+(A), they shall hold the seized property for ten business days before
+releasing it to an innocent owner. During this ten business day period, a
+pawnbroker may file an action for claim and delivery of the seized
+property, provided it also shall serve notice of this action to the law
+enforcement agency. If no notice is received within this ten business day
+period, the law enforcement agency may release the property to an
+identified innocent owner. A law enforcement agency that receives
+notice shall hold the property during the pendency of the action.”
+Penalties
+SECTION 4. Section 40-39-160 of the 1976 Code is amended to read:
+“Section 40-39-160. (1) If a pawnbroker violates Section 40-39-80,
+40-39-100, 40-39-110, or 40-39-130, the pledgor has a cause of action
+to recover from the pawnbroker actual damages and the right in an action
+other than a class action to recover from the person violating these
+provisions a penalty in an amount to be determined by the court of not
+less than one hundred nor more than one thousand dollars. No action
+pursuant to this subsection may be brought more than one year after the
+scheduled or accelerated maturity of the debt.
+(2) A pledgor is not obligated to pay a charge in excess of that
+allowed by this chapter, and has a right of refund of any excess charge
+paid within ten days of written demand. A refund may not be made by
+reducing the consumer’s obligation by the amount of the excess charge
+unless the pawnbroker has notified the pledgor that the pledgor may
+request a refund and the pledgor has not so requested within ten days
+thereafter.
+(3) In an action in which it is found that a pawnbroker has violated
+this chapter, the court shall award to the pledgor the costs of the action
+and to the pledgor’s attorney reasonable fees. In determining attorney’s
+fees the amount of recovery on behalf of the consumer is not controlling.
+(4) Liability to the pledgor for violation of Section 40-39-130 is in
+lieu of and not in addition to his liability under the Federal Truth in
+
+Lending Act. No action with respect to the same violation may be
+maintained pursuant to both subsection (1) of this section and the Federal
+Truth in Lending Act.
+(5) A pawnbroker who knowingly and intentionally violates the
+provisions of Section 40-39-90 is guilty of a misdemeanor and, upon
+conviction, must be fined not more than five hundred dollars or
+imprisoned not more than thirty days, or both. A violation of the
+provisions of this section is triable in magistrates or municipal court, as
+appropriate.”
+Time effective
+SECTION 5. This act takes effect ninety days after approval by the
+Governor.
+Ratified the 14th day of May, 2018.
+Approved the 17th day of May, 2018.
+__________

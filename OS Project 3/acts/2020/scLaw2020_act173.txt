@@ -1,0 +1,54 @@
+No. 173
+(R174, H3596)
+AN ACT TO AMEND SECTION 12-43-220, CODE OF LAWS OF
+SOUTH CAROLINA, 1976, RELATING TO CLASSIFICATION
+OF PROPERTY AND ASSESSMENT RATIOS FOR PURPOSES
+OF AD VALOREM TAXATION, SO AS TO LIMIT ROLLBACK
+TAXES TO THREE YEARS WHEN LAND CLASSIFIED AS
+AGRICULTURAL REAL PROPERTY IS APPLIED TO
+ANOTHER USE.
+Be it enacted by the General Assembly of the State of South Carolina:
+Reduction of rollback tax years
+SECTION 1. Section 12-43-220(d)(4) of the 1976 Code is amended to
+read:
+“(4) Except as provided pursuant to Section 12-43-222, when real
+property which is in agricultural use and is being valued, assessed, and
+taxed under the provisions of this article, is applied to a use other than
+agricultural, as evidenced by actions taken by the owner of the real
+property which is inconsistent with agricultural use, it is subject to
+additional taxes, referred to as rollback taxes, in an amount equal to the
+difference, if any, between the taxes paid or payable on the basis of the
+
+valuation and the assessment authorized pursuant to this item and the
+taxes that would have been paid or payable had the real property been
+valued, assessed, and taxed as other real property in the taxing district,
+in the current tax year (the year of change in use) and each of the three
+tax years immediately preceding in which the real property was valued,
+assessed, and taxed as provided in this item. If in the tax year in which a
+change in use of the real property occurs the real property was not
+valued, assessed, and taxed under this article, then the real property is
+subject to rollback taxes for each of the three tax years immediately
+preceding in which the real property was valued, assessed, and taxed
+pursuant to this item. In determining the amounts of the rollback taxes
+chargeable on real property which has undergone a change in use, the
+assessor for the rollback tax years involved shall ascertain:
+(A) the fair market value without consideration of the standing
+timber of such real property under the valuation standard applicable to
+other real property in the same classification;
+(B) the amount of the real property assessment for the particular
+tax year by multiplying such fair market value by the appropriate
+assessment ratio provided in this article;
+(C) the amount of the additional assessment on the real property
+for the particular tax year by deducting the amount of the actual
+assessment on the real property for that year from the amount of the real
+property assessment determined under (B) of this section;
+(D) the amount of the rollback for that tax year by multiplying
+the amount of the additional assessment determined under (C) of this
+section by the property tax rate of the taxing district applicable for that
+tax year.”
+Time effective
+SECTION 2. This act takes effect January 1, 2021, and applies for
+agricultural real property changed to another use after 2020.
+Ratified the 25th day of September, 2020.
+Approved the 29th day of September, 2020.
+__________
